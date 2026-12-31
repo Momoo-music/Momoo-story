@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://momoo-music.github.io/Momoo-story/not-quite-ordinary/oopsie-dance/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AmqoluSmw2o/mqdefault.jpg</video:thumbnail_loc>
+      <video:title>Oopsie Dance - Momoo</video:title>
+      <video:description>Original feel-good dance-pop by Momoo, from Not Quite Ordinary.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/AmqoluSmw2o</video:player_loc>
+      <video:duration>200</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>
