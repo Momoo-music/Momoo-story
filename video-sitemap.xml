@@ -12,4 +12,15 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://momoo-music.github.io/Momoo-story/not-quite-ordinary/we-never-went/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DgDSCOzo510/mqdefault.jpg</video:thumbnail_loc>
+      <video:title>We Never Went - Momoo</video:title>
+      <video:description>Original song by Momoo from Not Quite Ordinary, about a journey that never happened but stayed in memory.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/DgDSCOzo510</video:player_loc>
+      <video:duration>182</video:duration>
+      <video:publication_date>2026-12-30</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
