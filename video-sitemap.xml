@@ -23,4 +23,16 @@
       <video:publication_date>2026-12-30</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://momoo-music.github.io/Momoo-story/not-quite-ordinary/sideway-to-heaven/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/vd6W9rscWSw/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Sideway to Heaven - Momoo</video:title>
+      <video:description>Official full music video for Sideway to Heaven by Momoo, from Not Quite Ordinary.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/vd6W9rscWSw</video:player_loc>
+      <video:duration>197</video:duration>
+      <video:publication_date>2026-12-29T18:05:32-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
